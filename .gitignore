@@ -1,0 +1,13 @@
+# Build outputs
+build/
+CMakeUserPresets.json
+
+# Personal notes
+Notes.txt
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Name": "Desktop Scroll: One Window at a Time",
+        "Description": "Cycle windows while keeping every other eligible window minimized",
+        "Icon": "preferences-system-windows",
+        "Id": "desktop-scroll-one-window",
+        "Version": "1.0.0",
+        "License": "GPL-3.0-or-later"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script"
+}

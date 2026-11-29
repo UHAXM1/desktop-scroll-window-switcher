@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Id": "org.local.desktopscrollwindowswitcher",
+        "Name": "Cycle One Window at a Time",
+        "Description": "Minimize other windows and activate the next or previous window on desktop scroll",
+        "Version": "1.0.0",
+        "License": "GPL-3.0-or-later"
+    }
+}
